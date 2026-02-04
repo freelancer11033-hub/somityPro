@@ -1,0 +1,73 @@
+<!-- আগের কোডের সাথে ঠিকানা ও এনআইডি ফিল্ড যুক্ত করা হয়েছে -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/_20sdp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="সদস্য তথ্য ফরম"
+            android:textSize="@dimen/_18ssp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"/>
+
+        <!-- নাম এবং ফোন ফিল্ড (আগের মতই থাকবে) -->
+        <!-- ... (আগের কোড এখানে থাকবে) ... -->
+
+        <!-- ঠিকানা ফিল্ড (নতুন) -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:hint="বর্তমান ঠিকানা">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/_10sdp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- এনআইডি নম্বর ফিল্ড (নতুন) -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:hint="এনআইডি নম্বর">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNidNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:paddingStart="@dimen/_10sdp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- এনআইডি নম্বর ফিল্ড (নতুন) -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:hint="Email">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etRegEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:paddingStart="@dimen/_10sdp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- বাকি বাটন এবং ছবি আপলোড সেকশন আগের মতই থাকবে -->
+        <!-- ... (আগের কোড এখানে থাকবে) ... -->
+
+    </LinearLayout>
+</ScrollView>

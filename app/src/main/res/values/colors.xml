@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#00695C</color> <!-- Deep Teal -->
+    <color name="colorPrimaryDark">#004D40</color>
+    <color name="colorAccent">#FFAB00</color> <!-- Amber/Gold -->
+
+
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_dark">#757575</color>
+
+    <color name="success_green">#2E7D32</color>
+    <color name="error_red">#C62828</color>
+    <color name="bg_color">#F8F9FA</color>
+
+    <color name="input_stroke">#CBD5E1</color>
+    <color name="text_main">#1E293B</color>
+    <color name="text_sub">#64748B</color>
+
+
+</resources>
